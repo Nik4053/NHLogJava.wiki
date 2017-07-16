@@ -11,3 +11,4 @@
     3. Creating a new Maneuver
 7. Using the Logger
 8. See the Javadoc
+9. Contributing
