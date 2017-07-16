@@ -12,3 +12,4 @@
 7. Using the Logger
 8. See the Javadoc
 9. Contributing
+10. Dependencies
